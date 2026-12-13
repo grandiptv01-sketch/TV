@@ -2,11 +2,11 @@
 
 #EXTINF:-1 tvg-logo="https://dl.dropbox.com/scl/fi/qbcsjo8nsbqnlyuh9mra8/IMG_20260101_211731_805.jpg?rlkey=4w15ir9e0vsdm6e34evxxp5j8&st=39fdu0bk&dl=0" group-title="RUZIEV + IPTV PREMIUM АВТОР: АРТУР РУЗИЕВ " ,RUZIEV IPTV PREMIUM АВТОР[РУЗИЕВ АРТУР]
 https://fr.ah.fm/live
-#EXTINF:-1 tvg-logo="https://dl.dropbox.com/scl/fi/qbcsjo8nsbqnlyuh9mra8/IMG_20260101_211731_805.jpg?rlkey=4w15ir9e0vsdm6e34evxxp5j8&st=39fdu0bk&dl=0" group-title="✓ { ОБНОВЛЕНИЕ 2026/12/08 ОБНОВИЛ }",...
+#EXTINF:-1 tvg-logo="https://dl.dropbox.com/scl/fi/qbcsjo8nsbqnlyuh9mra8/IMG_20260101_211731_805.jpg?rlkey=4w15ir9e0vsdm6e34evxxp5j8&st=39fdu0bk&dl=0" group-title="✓ { ОБНОВЛЕНИЕ 2026/12/14 ОБНОВИЛ }",...
 http://sc4.gergosnet.com/mxHD.mp3
 #EXTINF:-1 tvg-logo="https://cdn.discordapp.com/attachments/739384288256196653/763690935401840640/discord.png" group-title="ОБЩЕНИЕ ТОЛЬКО В TELEGRAM https://t.me/GRANDPLUS_RUZIEV",МОЙ ЧАТ: https://t.me/GRANDPLUS_RUZIEV
 http://sc4.gergosnet.com/pulsHD.mp3
-#EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/3l38w595m1kt26k/logopit_1652914443716.jpg" group-title="СПАСИБО ЗА ТРУД : 5614 6812 0418 1428",{ ОБНОВИЛ }™
+#EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/3l38w595m1kt26k/logopit_1652914443716.jpg" group-title="СПАСИБО ЗА ТРУД :",{ ОБНОВИЛ }™
 http://sc4.gergosnet.com/pulstranceHD.mp3
 http://s06.wsbof.com:8080/s//TNT.m3u8
 
@@ -515,6 +515,392 @@ https://data01-cdn.11cdn.org/fi2lm/375eb63c22e3c4d8d68b12f4be24f934/7f_1.Troe.iz
 https://data00-cdn.11cdn.org/fi2lm/375eb63c22e3c4d8d68b12f4be24f934/7f_2.Kanikuly.v.Prostokvashino.1980.x264.BDRip.1080p-prishel.a1.03.04.18.mp4
 #EXTINF:0 tvg-logo="http://ttvrun.one/uploads/8RB5ZF6a8W06V4l1jiSZurZYtdQxdZ.png"  group-title="GRAND TV", Zima.v.Prostokvashino 3 серия
 https://data00-cdn.11cdn.org/fi2lm/375eb63c22e3c4d8d68b12f4be24f934/7f_3.Zima.v.Prostokvashino.1984.x264.BDRip.1080p-prishel.a1.03.04.18.mp4
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 group-title="SMAYL (VPN)",ПЕРВЫЙ КАНАЛ HD
+http://91.205.196.7:8000/play/a014
+#EXTINF:-1 group-title="SMAYL (VPN)",НТВ HD
+http://91.205.196.7:8000/play/a015
+#EXTINF:-1 group-title="SMAYL (VPN)",НТВ СЕРИАЛ
+http://91.205.196.7:8000/play/a02g
+#EXTINF:-1 group-title="SMAYL (VPN)",НТВ ПРАВО
+http://91.205.196.7:8000/play/a02f
+#EXTINF:-1 group-title="SMAYL (VPN)",НТВ СТИЛЬ
+http://91.205.196.7:8000/play/a02e
+#EXTINF:-1 group-title="SMAYL (VPN)",РОССИЯ 24
+http://91.205.196.7:8000/play/a013
+#EXTINF:-1 group-title="SMAYL (VPN)",РЕН ТВ
+http://91.205.196.7:8000/play/a016
+#EXTINF:-1 group-title="SMAYL (VPN)",ТНТ4
+http://91.205.196.7:8000/play/a018
+#EXTINF:-1 group-title="SMAYL (VPN)",ТНТ HD
+http://91.205.196.7:8000/play/a017
+#EXTINF:-1 group-title="SMAYL (VPN)",РОССИЯ К
+http://91.205.196.7:8000/play/a01j
+#EXTINF:-1 group-title="SMAYL (VPN)",РТР ПЛАНЕТА
+http://91.205.196.7:8000/play/a00c
+#EXTINF:-1 group-title="SMAYL (VPN)",NAT GEO WILD HD
+http://91.205.196.7:8000/play/a02a
+#EXTINF:-1 group-title="SMAYL (VPN)",ANIMAL PLANET HD
+http://91.205.196.7:8000/play/a029
+#EXTINF:-1 group-title="SMAYL (VPN)",DISCOVERY CHANNEL HD
+http://91.205.196.7:8000/play/a023
+#EXTINF:-1 group-title="SMAYL (VPN)",NATIONAL GEOGRAPHIC
+http://91.205.196.7:8000/play/a024
+#EXTINF:-1 group-title="SMAYL (VPN)",Охотник и рыболов HD
+http://91.205.196.7:8000/play/a028
+#EXTINF:-1 group-title="SMAYL (VPN)",TLC HD
+http://91.205.196.7:8000/play/a027
+#EXTINF:-1 group-title="SMAYL (VPN)",Пятый international
+http://91.205.196.7:8000/play/a039
+#EXTINF:-1 group-title="SMAYL (VPN)",Домашний International 
+http://91.205.196.7:8000/play/a037
+#EXTINF:-1 group-title="SMAYL (VPN)",СТС Kids international
+http://91.205.196.7:8000/play/a03a
+#EXTINF:-1 group-title="SMAYL (VPN)",СТС international
+http://91.205.196.7:8000/play/a036
+#EXTINF:-1 group-title="SMAYL (VPN)",Рен ТВ international 
+http://91.205.196.7:8000/play/a038
+#EXTINF:-1 group-title="SMAYL (VPN)",EURONEWS
+http://91.205.196.7:8000/play/a00x
+#EXTINF:-1 group-title="SMAYL (VPN)",МИР 24
+http://91.205.196.7:8000/play/a011
+#EXTINF:-1 group-title="SMAYL (VPN)",РБК
+http://91.205.196.7:8000/play/a010
+#EXTINF:-1 group-title="SMAYL (VPN)",МИР
+http://91.205.196.7:8000/play/a012
+#EXTINF:-1 group-title="SMAYL (VPN)",ПЯТНИЦА
+http://91.205.196.7:8000/play/a01a
+#EXTINF:-1 group-title="SMAYL (VPN)",СТС
+http://91.205.196.7:8000/play/a019
+#EXTINF:-1 group-title="SMAYL (VPN)",Пятый канал
+http://91.205.196.7:8000/play/a01c
+#EXTINF:-1 group-title="SMAYL (VPN)",ДОМАШНИЙ
+http://91.205.196.7:8000/play/a01b
+#EXTINF:-1 group-title="SMAYL (VPN)",ТВЦ
+http://91.205.196.7:8000/play/a01g
+#EXTINF:-1 group-title="SMAYL (VPN)",ЗВЕЗДА
+http://91.205.196.7:8000/play/a01h
+#EXTINF:-1 group-title="SMAYL (VPN)",АВТО ПЛЮС
+http://91.205.196.7:8000/play/a026
+#EXTINF:-1 group-title="SMAYL (VPN)",ТЕЛЕКАФЕ
+http://91.205.196.7:8000/play/a02d
+#EXTINF:-1 group-title="SMAYL (VPN)",КУХНЯ ТВ
+http://91.205.196.7:8000/play/a02b
+#EXTINF:-1 group-title="SMAYL (VPN)",TV1000 HD
+http://91.205.196.7:8000/play/a02j
+#EXTINF:-1 group-title="SMAYL (VPN)",КИНОМИКС HD
+http://91.205.196.7:8000/play/a02k
+#EXTINF:-1 group-title="SMAYL (VPN)",КИНОПРЕМЬЕРА HD
+http://91.205.196.7:8000/play/a02m
+#EXTINF:-1 group-title="SMAYL (VPN)",МУЖСКОЕ КИНО HD
+http://91.205.196.7:8000/play/a02n
+#EXTINF:-1 group-title="SMAYL (VPN)",Наше Новое кино
+http://91.205.196.7:8000/play/a03k
+#EXTINF:-1 group-title="SMAYL (VPN)",ИНДИЙСКОЕ КИНО
+http://91.205.196.7:8000/play/a02q
+#EXTINF:-1 group-title="SMAYL (VPN)",ИНДИЯ
+http://91.205.196.7:8000/play/a02r
+#EXTINF:-1 group-title="SMAYL (VPN)",ТВ3
+http://91.205.196.7:8000/play/a02p
+#EXTINF:-1 group-title="SMAYL (VPN)",ЕВРОКИНО HD
+http://91.205.196.7:8000/play/a02o
+#EXTINF:-1 group-title="SMAYL (VPN)",Delta Music
+http://91.205.196.7:8000/play/a035
+#EXTINF:-1 group-title="SMAYL (VPN)",Romance
+http://91.205.196.7:8000/play/a03j
+#EXTINF:-1 group-title="SMAYL (VPN)",СТС KIDS
+http://91.205.196.7:8000/play/a01k
+#EXTINF:-1 group-title="SMAYL (VPN)",BABY TV
+http://91.205.196.7:8000/play/a01p
+#EXTINF:-1 group-title="SMAYL (VPN)",КАРУСЕЛЬ
+http://91.205.196.7:8000/play/a01o
+#EXTINF:-1 group-title="SMAYL (VPN)",NICK JR
+http://91.205.196.7:8000/play/a01q
+#EXTINF:-1 group-title="SMAYL (VPN)",NICKELODEON HD
+http://91.205.196.7:8000/play/a01r
+#EXTINF:-1 group-title="SMAYL (VPN)",SONG TV Russia HD
+http://91.205.196.7:8000/play/a01x
+#EXTINF:-1 group-title="SMAYL (VPN)",Музыка первого HD
+http://91.205.196.7:8000/play/a01y
+#EXTINF:-1 group-title="SMAYL (VPN)",Шансон ТВ
+http://91.205.196.7:8000/play/a01w
+#EXTINF:-1 group-title="SMAYL (VPN)",МАТЧ! БОЕЦ
+http://91.205.196.7:8000/play/a02s
+#EXTINF:-1 group-title="SMAYL (VPN)",FAST SPORT HD
+http://91.205.196.7:8000/play/a02t
+#EXTINF:-1 group-title="SMAYL (VPN)",EUROSPORT 1 HD
+http://91.205.196.7:8000/play/a02v
+#EXTINF:-1 group-title="SMAYL (VPN)",EUROSPORT 2 HD
+http://91.205.196.7:8000/play/a02w
+#EXTINF:-1 group-title="SMAYL (VPN)",МАТЧ! ПЛАНЕТА
+http://91.205.196.7:8000/play/a02u
+#EXTINF:-1 group-title="SMAYL (VPN)",МАТЧ! ФУТБОЛ 1 HD
+http://91.205.196.7:8000/play/a02z
+#EXTINF:-1 group-title="SMAYL (VPN)",МАТЧ! ФУТБОЛ 2 HD
+http://91.205.196.7:8000/play/a030
+#EXTINF:-1 group-title="SMAYL (VPN)",Матч Премьер
+http://91.205.196.7:8000/play/a03l
+#EXTINF:-1 group-title="SMAYL (VPN)",Viasat Sport
+http://91.205.196.7:8000/play/a02y
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/v1764115193/wnzqqraawj1oebrqgpdp.png",7 Канал
+https://kgtv.online/live/7_kanal/0.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" ,УТРК Баластан [KG]
+https://kgtv.online/live/utrk/chunklist_w1037221610.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" ,УТРК Музыка [KG]
+https://kgtv.online/live/muzyka/chunklist_w952237967.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" ,УТРК Маданият [KG]
+https://kgtv.online/live/madaniyat/chunklist_w631758037.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783089596/itu0anr8pvqkzxcv6xgi.png",Любимый [KG]
+https://kgtv.online/live/lyubimyy/playlist.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270567/pcib0mid4sbk0x6lqook.png",АЛА-ТОО 24
+https://kgtv.online/live/alatoo24/chunklist_w1210136565.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/v1764115880/jz4pi9adowxpqyjvuctp.png",Tv 15
+https://kgtv.online/live/tv_15/0.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783090383/ta9knwgz0vaci5npru8z.png",CineMax
+https://kgtv.online/live/68hyrm08nq/playlist.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1775720265/mghgj3aebsqirffzehes.jpg",Region Tv
+https://kgtv.online/live/regiontv/4.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/v1764115861/faptyiqqipirkgcqfvs4.png",XPTV
+https://kgtv.online/live/xptv/xptv1.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1791637174/tpgcvk1nrjhqenjhobn1.png",Ош ТВ
+https://kgtv.online/live/osh_tv/0.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270058/zxnmyoruldbitdzo3kip.jpg",ЮТС
+https://kgtv.online/live/yutc/index.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1784473423/hit6vt3lr96yu6mrt53v.png",TRT World
+https://kgtv.online/live/vnojtz0nfd/playlist.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/DW_%28TV%29_Logo_2012.png",DW News
+https://kgtv.online/live/1vbl08oct2/index.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1784477298/ruvrjdth6dgrn3l2k0ap.svg",TRT Haber
+https://kgtv.online/live/4y8tli9oj3/master.m3u8
+#EXTINF:-1 group-title="Saima Telecom (VPN)" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1784480207/ge3k4tie4i65obkvmgpw.jpg",TRT Müzik
+https://kgtv.online/live/c7rd14cojp/master.m3u8
+
+
+
+
+
+#EXTINF:-1 tvg-id="Antenna2000s.ru" tvg-name="ANTENNA Кино 2000-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Кино 2000-х
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="Antenna70S.ru" tvg-name="ANTENNA Кино 70-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Кино 70-х
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="Antenna80s.ru" tvg-name="ANTENNA Кино 80-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Кино 80-х
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAmoral.ru" tvg-name="ANTENNA Аморал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Аморал
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAnime.ru" tvg-name="ANTENNA Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Аниме
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMartialArts.ru" tvg-name="ANTENNA Боевые искусства" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Боевые искусства
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-id="AntennaDetective.ru" tvg-name="ANTENNA Детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Детективы
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKids.ru" tvg-name="ANTENNA Детское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Детское кино
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFamily.ru" tvg-name="ANTENNA Для всей семьи" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Для всей семьи
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaEpos.ru" tvg-name="ANTENNA Эпосы и легенды" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Эпосы и легенды
+https://live.antenna-tv.com/epos/index.m3u8
+#EXTINF:-1 tvg-id="AntennaEsheSvaty.ru" tvg-name="ещё Сваты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-svaty/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ещё Сваты
+https://live.antenna-tv.com/eshe-svaty/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFantasy.ru" tvg-name="ANTENNA Фэнтези" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Фэнтези
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaGollivudKlassika.ru" tvg-name="ANTENNA Голливудская классика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Голливудская классика
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHistory.ru" tvg-name="ANTENNA История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA История
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaDisaster.ru" tvg-name="ANTENNA Фильмы-катастрофы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Фильмы-катастрофы
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKitay.ru" tvg-name="ANTENNA Китай и Гонконг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Китай и Гонконг
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-id="AntennaComedy.ru" tvg-name="ANTENNA Комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Комедии
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKomediiBoeviki.ru" tvg-name="ANTENNA Комедийные боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Комедийные боевики
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHorrorComedy.ru" tvg-name="ANTENNA Комедии ужасов" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Комедии ужасов
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKoreanCinema.ru" tvg-name="ANTENNA Корейское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Корейское кино
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaCrime.ru" tvg-name="ANTENNA Криминал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Криминал
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMafia.ru" tvg-name="ANTENNA Мафия и гангстеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мафия и гангстеры
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMonstry.ru" tvg-name="ANTENNA Монстры и зомби" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Монстры и зомби
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-id="AntennaCartoons.ru" tvg-name="ANTENNA Мультфильмы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мультфильмы
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNemeckoe.ru" tvg-name="ANTENNA Немецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Немецкое кино
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNoir.ru" tvg-name="ANTENNA Нуар" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Нуар
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNewReleases.ru" tvg-name="ANTENNA Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Новинки
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaNewYear.ru" tvg-name="ANTENNA Новогоднее кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Новогоднее кино
+https://live.antenna-tv.com/novogodnee/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHeist.ru" tvg-name="ANTENNA Ограбления" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Ограбления
+https://live.antenna-tv.com/ogrableniya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaPodrostki.ru" tvg-name="ANTENNA Подростковое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Подростковое кино
+https://live.antenna-tv.com/podrostki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAdventure.ru" tvg-name="ANTENNA Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Приключения
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRetroFantastika.ru" tvg-name="ANTENNA Ретро-фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Ретро-фантастика
+https://live.antenna-tv.com/retro-fantastika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRetro.ru" tvg-name="ANTENNA Ретро" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Ретро
+https://live.antenna-tv.com/retro-kino/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRomcom.ru" tvg-name="ANTENNA Романтические комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Романтические комедии
+https://live.antenna-tv.com/romkom/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRussianCinema.ru" tvg-name="ANTENNA Российское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Российское кино
+https://live.antenna-tv.com/rossiyskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRusskieKomedii.ru" tvg-name="ANTENNA Российские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Российские комедии
+https://live.antenna-tv.com/russkie-komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFamilyComedy.ru" tvg-name="ANTENNA Семейные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Семейные комедии
+https://live.antenna-tv.com/semeynye-komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSpy.ru" tvg-name="ANTENNA Шпионское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Шпионское кино
+https://live.antenna-tv.com/shpionskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSkandinavskoe.ru" tvg-name="ANTENNA Скандинавское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Скандинавское кино
+https://live.antenna-tv.com/skandinavskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaFairyTales.ru" tvg-name="ANTENNA Сказки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Сказки
+https://live.antenna-tv.com/skazki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSovetskieDetektivy.ru" tvg-name="ANTENNA Советские детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Советские детективы
+https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSuperheroes.ru" tvg-name="ANTENNA Супергерои" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Супергерои
+https://live.antenna-tv.com/supergeroi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTureckoe.ru" tvg-name="ANTENNA Турецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Турецкое кино
+https://live.antenna-tv.com/tureckoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTyurma.ru" tvg-name="ANTENNA Тюрьма и побег" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Тюрьма и побег
+https://live.antenna-tv.com/tyurma/index.m3u8
+#EXTINF:-1 tvg-id="AntennaHorror.ru" tvg-name="ANTENNA Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Ужасы
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaWesterns.ru" tvg-name="ANTENNA Вестерны" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Вестерны
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="AntennaWar.ru" tvg-name="ANTENNA Военные" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Военные
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-id="AntennaVostochnayaEvropa.ru" tvg-name="ANTENNA Восточная Европа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Восточная Европа
+https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
+#EXTINF:-1 tvg-id="AntennaWWII.ru" tvg-name="ANTENNA Великая Отечественная" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Великая Отечественная
+https://live.antenna-tv.com/vov/index.m3u8
+#EXTINF:-1 tvg-id="AntennaVyzhivanie.ru" tvg-name="ANTENNA Выживание" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Выживание
+https://live.antenna-tv.com/vyzhivanie/index.m3u8
+#EXTINF:-1 tvg-id="AntennaYaponskoe.ru" tvg-name="ANTENNA Японское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Японское кино
+https://live.antenna-tv.com/yaponskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaZhenskoe.ru" tvg-name="ANTENNA Женское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/zhenskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Женское кино
+https://live.antenna-tv.com/zhenskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAction.ru" tvg-name="ANTENNA Боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Боевики
+https://live.antenna-tv.com/boeviki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaRomance.ru" tvg-name="ANTENNA Мелодрамы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/melodramy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мелодрамы
+https://live.antenna-tv.com/melodramy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMyuzikly.ru" tvg-name="ANTENNA Мюзиклы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/myuzikly/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мюзиклы
+https://live.antenna-tv.com/myuzikly/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSovietComedy.ru" tvg-name="ANTENNA Советские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-komedii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Советские комедии
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSovietCinema.ru" tvg-name="ANTENNA Советское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Советское кино
+https://live.antenna-tv.com/sovetskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaIndianCinema.ru" tvg-name="ANTENNA Индийское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/indiyskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Индийское кино
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAziatskieUzhasy.ru" tvg-name="ANTENNA Азиатские ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-uzhasy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Азиатские ужасы
+https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaCrimeComedy.ru" tvg-name="ANTENNA Криминальные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/krimkom/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Криминальные комедии
+https://live.antenna-tv.com/krimkom/index.m3u8
+#EXTINF:-1 tvg-id="AntennaMystic.ru" tvg-name="ANTENNA Мистика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mistika/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мистика
+https://live.antenna-tv.com/mistika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTrueStories.ru" tvg-name="ANTENNA По реальным событиям" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/realnye-sobytiya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA По реальным событиям
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaSpace.ru" tvg-name="ANTENNA Космос и будущее" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kosmos/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Космос и будущее
+https://live.antenna-tv.com/kosmos/index.m3u8
+#EXTINF:-1 tvg-id="AntennaTopRated.ru" tvg-name="ANTENNA Высокий рейтинг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/top-rating/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Высокий рейтинг
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:-1 tvg-id="AntennaPsychoThriller.ru" tvg-name="ANTENNA Психологические триллеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/psy-trillery/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Психологические триллеры
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+#EXTINF:-1 tvg-id="AntennaProZhivotnyh.ru" tvg-name="ANTENNA Про животных" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/pro-zhivotnyh/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Про животных
+https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKanadaAvstraliya.ru" tvg-name="ANTENNA Канада и Австралия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kanada-avstraliya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Канада и Австралия
+https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaEkranizacii.ru" tvg-name="ANTENNA Экранизации" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ekranizacii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Экранизации
+https://live.antenna-tv.com/ekranizacii/index.m3u8
+
+
+
+
+
+
+
+
+#EXTINF:-1 tvg-id="AntennaKadrBoevik.ru" tvg-name="КАДР Боевик" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-boevik/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Боевик
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrDetektiv.ru" tvg-name="КАДР Детектив" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-detektiv/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Детектив
+https://live.antenna-tv.com/kadr-detektiv/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrHity.ru" tvg-name="КАДР Хиты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-hity/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Хиты
+https://live.antenna-tv.com/kadr-hity/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrMalyshi.ru" tvg-name="КАДР Малыши" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-malyshi/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Малыши
+https://live.antenna-tv.com/kadr-malyshi/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrMir.ru" tvg-name="КАДР Мир" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Мир
+https://live.antenna-tv.com/kadr-mir/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrMult.ru" tvg-name="КАДР Мульт" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mult/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Мульт
+https://live.antenna-tv.com/kadr-mult/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrNauka.ru" tvg-name="КАДР Наука" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-nauka/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Наука
+https://live.antenna-tv.com/kadr-nauka/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrNovinki.ru" tvg-name="КАДР Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-novinki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Новинки
+https://live.antenna-tv.com/kadr-novinki/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrRodnoe.ru" tvg-name="КАДР Родное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-rodnoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Родное
+https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrSovetskoe.ru" tvg-name="КАДР Советское" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-sovetskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Советское
+https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrTriller.ru" tvg-name="КАДР Триллер" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-triller/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Триллер
+https://live.antenna-tv.com/kadr-triller/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrUzhasy.ru" tvg-name="КАДР Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-uzhasy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Ужасы
+https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrVoennoe.ru" tvg-name="КАДР Военное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-voennoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Военное
+https://live.antenna-tv.com/kadr-voennoe/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrKino.ru" tvg-name="КАДР Кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kino/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Кино
+https://live.antenna-tv.com/kadr-kino/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrKomediya.ru" tvg-name="КАДР Комедия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-komediya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Комедия
+https://live.antenna-tv.com/kadr-komediya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrMelodrama.ru" tvg-name="КАДР Мелодрама" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-melodrama/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Мелодрама
+https://live.antenna-tv.com/kadr-melodrama/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrFantastika.ru" tvg-name="КАДР Фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-fantastika/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Фантастика
+https://live.antenna-tv.com/kadr-fantastika/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrPriklyucheniya.ru" tvg-name="КАДР Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priklyucheniya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Приключения
+https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrArthaus.ru" tvg-name="КАДР Артхаус" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Артхаус
+https://live.antenna-tv.com/kadr-arthaus/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrKult.ru" tvg-name="КАДР Культ" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kult/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Культ
+https://live.antenna-tv.com/kadr-kult/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrAnime.ru" tvg-name="КАДР Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Аниме
+https://live.antenna-tv.com/kadr-anime/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrBollivud.ru" tvg-name="КАДР Болливуд" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Болливуд
+https://live.antenna-tv.com/kadr-bollivud/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrTurciya.ru" tvg-name="КАДР Турция" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-turciya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Турция
+https://live.antenna-tv.com/kadr-turciya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrSemya.ru" tvg-name="КАДР Семья" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-semya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Семья
+https://live.antenna-tv.com/kadr-semya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrDok.ru" tvg-name="КАДР Док" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-dok/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Док
+https://live.antenna-tv.com/kadr-dok/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrIstoriya.ru" tvg-name="КАДР История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР История
+https://live.antenna-tv.com/kadr-istoriya/index.m3u8
+#EXTINF:-1 tvg-id="AntennaKadrPriroda.ru" tvg-name="КАДР Природа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priroda/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",КАДР Природа
+https://live.antenna-tv.com/kadr-priroda/index.m3u8
+#EXTINF:-1 tvg-id="AntennaAziatskieBoeviki.ru" tvg-name="ANTENNA Азиатские боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Азиатские боевики
+https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
+
+
+
+
 
 #EXTINF:-1 group-title="RUZIEV VIP IPTV Авторские" tvg-id="ttv32445" tvg-name="+100500" catchup="default" catchup-source="http://streamer.enchart.one/42/4a377d8001f3e1a087ef6b007750604270872876/3638/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/Hk9xAoVsEyPUpQUMNhlZV5RyuhCHmU.png",+100500
 #EXTGRP:RUZIEV VIP IPTV Авторские
@@ -5754,59 +6140,6 @@ http://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
 https://vod.tuva.ru/kinotv/index.m3u8
 
 
-#EXTINF:-1,Русский иллюзион
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.203:1234
-
-#EXTINF:-1,Киноман
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.236:1234
-
-http://213.141.224.226:4022/udp/238.1.1.164:1234
-#EXTINF:-1,НТВ ХИТ
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.200:1234
-#EXTINF:-1,Кинокомедия
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.87:1234
-#EXTINF:-1,Dom Kino+2
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.91:1234
-#EXTINF:-1,Дом кино Premium HD
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.90:1234
-#EXTINF:-1,TV 21 
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.95:1234
-#EXTINF:-1,Cinema
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.97:1234
-#EXTINF:-1,Bolt 
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.105:1234
-#EXTINF:-1,Киносвидание
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.156:1234
-#EXTINF:-1,Т24
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.158:1234
-#EXTINF:-1,Киносезон
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.171:1234
-#EXTINF:-1,Киноужас
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.189:1234
-#EXTINF:-1,НСТ
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.101:1234
-#EXTINF:-1,Hollywood
-#EXTGRP:RUZIEV MY TV +
-http://83.217.12.157:81/udp/239.1.1.208:1234
-#EXTINF:-1,Легенда
-#EXTGRP:RUZIEV MY TV +
-http://185.229.235.30:8005/udp/225.15.3.55:2345
-
-
 #EXTINF:-1 tvg-id="ttv31509" tvg-name="CHERTV&KINOMIX" tvg-logo="https://i.postimg.cc/v85dGRbM/kinomix-uric.png", CHERTV&KINOMIX
 #EXTGRP:RUZIEV MY TV +
 https://ab2262fdd9c5.eu-central-1.playback.live-video.net/api/video/v1/eu-central-1.061051251131.channel.kOLvChA3aUIE.m3u8
@@ -6107,202 +6440,6 @@ http://xbujw5ry.megogo.xyz/iptv/N7H9M3GCUWG5LN2AFN9D7ZBB/31716/index.m3u8
 https://edge4.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 
 
-#EXTINF:-1 tvg-id="Antenna2000s.ru" tvg-name="ANTENNA Кино 2000-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Кино 2000-х
-https://live.antenna-tv.com/2000s/index.m3u8
-#EXTINF:-1 tvg-id="Antenna70S.ru" tvg-name="ANTENNA Кино 70-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Кино 70-х
-https://live.antenna-tv.com/70s/index.m3u8
-#EXTINF:-1 tvg-id="Antenna80s.ru" tvg-name="ANTENNA Кино 80-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Кино 80-х
-https://live.antenna-tv.com/80s/index.m3u8
-#EXTINF:-1 tvg-id="AntennaAmoral.ru" tvg-name="ANTENNA Аморал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Аморал
-https://live.antenna-tv.com/amoral/index.m3u8
-#EXTINF:-1 tvg-id="AntennaAnime.ru" tvg-name="ANTENNA Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Аниме
-https://live.antenna-tv.com/anime/index.m3u8
-#EXTINF:-1 tvg-id="AntennaMartialArts.ru" tvg-name="ANTENNA Боевые искусства" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Боевые искусства
-https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
-#EXTINF:-1 tvg-id="AntennaDetective.ru" tvg-name="ANTENNA Детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Детективы
-https://live.antenna-tv.com/detektivy/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKids.ru" tvg-name="ANTENNA Детское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Детское кино
-https://live.antenna-tv.com/detskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaFamily.ru" tvg-name="ANTENNA Для всей семьи" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/dlya-semi/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Для всей семьи
-https://live.antenna-tv.com/dlya-semi/index.m3u8
-#EXTINF:-1 tvg-id="AntennaEpos.ru" tvg-name="ANTENNA Эпосы и легенды" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Эпосы и легенды
-https://live.antenna-tv.com/epos/index.m3u8
-#EXTINF:-1 tvg-id="AntennaEsheSvaty.ru" tvg-name="ещё Сваты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/eshe-svaty/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ещё Сваты
-https://live.antenna-tv.com/eshe-svaty/index.m3u8
-#EXTINF:-1 tvg-id="AntennaFantasy.ru" tvg-name="ANTENNA Фэнтези" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Фэнтези
-https://live.antenna-tv.com/fentezi/index.m3u8
-#EXTINF:-1 tvg-id="AntennaGollivudKlassika.ru" tvg-name="ANTENNA Голливудская классика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/gollivud-klassika/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Голливудская классика
-https://live.antenna-tv.com/gollivud-klassika/index.m3u8
-#EXTINF:-1 tvg-id="AntennaHistory.ru" tvg-name="ANTENNA История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA История
-https://live.antenna-tv.com/istoriya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaDisaster.ru" tvg-name="ANTENNA Фильмы-катастрофы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Фильмы-катастрофы
-https://live.antenna-tv.com/katastrofy/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKitay.ru" tvg-name="ANTENNA Китай и Гонконг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Китай и Гонконг
-https://live.antenna-tv.com/kitay/index.m3u8
-#EXTINF:-1 tvg-id="AntennaComedy.ru" tvg-name="ANTENNA Комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Комедии
-https://live.antenna-tv.com/komedii/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKomediiBoeviki.ru" tvg-name="ANTENNA Комедийные боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-boeviki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Комедийные боевики
-https://live.antenna-tv.com/komedii-boeviki/index.m3u8
-#EXTINF:-1 tvg-id="AntennaHorrorComedy.ru" tvg-name="ANTENNA Комедии ужасов" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii-uzhasov/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Комедии ужасов
-https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKoreanCinema.ru" tvg-name="ANTENNA Корейское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Корейское кино
-https://live.antenna-tv.com/koreyskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaCrime.ru" tvg-name="ANTENNA Криминал" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Криминал
-https://live.antenna-tv.com/kriminal-film/index.m3u8
-#EXTINF:-1 tvg-id="AntennaMafia.ru" tvg-name="ANTENNA Мафия и гангстеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мафия и гангстеры
-https://live.antenna-tv.com/mafiya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaMonstry.ru" tvg-name="ANTENNA Монстры и зомби" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Монстры и зомби
-https://live.antenna-tv.com/monstry/index.m3u8
-#EXTINF:-1 tvg-id="AntennaCartoons.ru" tvg-name="ANTENNA Мультфильмы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мультфильмы
-https://live.antenna-tv.com/multfilmy/index.m3u8
-#EXTINF:-1 tvg-id="AntennaNemeckoe.ru" tvg-name="ANTENNA Немецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Немецкое кино
-https://live.antenna-tv.com/nemeckoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaNoir.ru" tvg-name="ANTENNA Нуар" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/noir/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Нуар
-https://live.antenna-tv.com/noir/index.m3u8
-#EXTINF:-1 tvg-id="AntennaNewReleases.ru" tvg-name="ANTENNA Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Новинки
-https://live.antenna-tv.com/novinki/index.m3u8
-#EXTINF:-1 tvg-id="AntennaNewYear.ru" tvg-name="ANTENNA Новогоднее кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novogodnee/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Новогоднее кино
-https://live.antenna-tv.com/novogodnee/index.m3u8
-#EXTINF:-1 tvg-id="AntennaHeist.ru" tvg-name="ANTENNA Ограбления" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ogrableniya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Ограбления
-https://live.antenna-tv.com/ogrableniya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaPodrostki.ru" tvg-name="ANTENNA Подростковое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/podrostki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Подростковое кино
-https://live.antenna-tv.com/podrostki/index.m3u8
-#EXTINF:-1 tvg-id="AntennaAdventure.ru" tvg-name="ANTENNA Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Приключения
-https://live.antenna-tv.com/priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaRetroFantastika.ru" tvg-name="ANTENNA Ретро-фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-fantastika/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Ретро-фантастика
-https://live.antenna-tv.com/retro-fantastika/index.m3u8
-#EXTINF:-1 tvg-id="AntennaRetro.ru" tvg-name="ANTENNA Ретро" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/retro-kino/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Ретро
-https://live.antenna-tv.com/retro-kino/index.m3u8
-#EXTINF:-1 tvg-id="AntennaRomcom.ru" tvg-name="ANTENNA Романтические комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/romkom/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Романтические комедии
-https://live.antenna-tv.com/romkom/index.m3u8
-#EXTINF:-1 tvg-id="AntennaRussianCinema.ru" tvg-name="ANTENNA Российское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/rossiyskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Российское кино
-https://live.antenna-tv.com/rossiyskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaRusskieKomedii.ru" tvg-name="ANTENNA Российские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/russkie-komedii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Российские комедии
-https://live.antenna-tv.com/russkie-komedii/index.m3u8
-#EXTINF:-1 tvg-id="AntennaFamilyComedy.ru" tvg-name="ANTENNA Семейные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/semeynye-komedii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Семейные комедии
-https://live.antenna-tv.com/semeynye-komedii/index.m3u8
-#EXTINF:-1 tvg-id="AntennaSpy.ru" tvg-name="ANTENNA Шпионское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/shpionskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Шпионское кино
-https://live.antenna-tv.com/shpionskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaSkandinavskoe.ru" tvg-name="ANTENNA Скандинавское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skandinavskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Скандинавское кино
-https://live.antenna-tv.com/skandinavskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaFairyTales.ru" tvg-name="ANTENNA Сказки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Сказки
-https://live.antenna-tv.com/skazki/index.m3u8
-#EXTINF:-1 tvg-id="AntennaSovetskieDetektivy.ru" tvg-name="ANTENNA Советские детективы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-detektivy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Советские детективы
-https://live.antenna-tv.com/sovetskie-detektivy/index.m3u8
-#EXTINF:-1 tvg-id="AntennaSuperheroes.ru" tvg-name="ANTENNA Супергерои" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/supergeroi/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Супергерои
-https://live.antenna-tv.com/supergeroi/index.m3u8
-#EXTINF:-1 tvg-id="AntennaTureckoe.ru" tvg-name="ANTENNA Турецкое кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tureckoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Турецкое кино
-https://live.antenna-tv.com/tureckoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaTyurma.ru" tvg-name="ANTENNA Тюрьма и побег" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/tyurma/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Тюрьма и побег
-https://live.antenna-tv.com/tyurma/index.m3u8
-#EXTINF:-1 tvg-id="AntennaHorror.ru" tvg-name="ANTENNA Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Ужасы
-https://live.antenna-tv.com/uzhasy/index.m3u8
-#EXTINF:-1 tvg-id="AntennaWesterns.ru" tvg-name="ANTENNA Вестерны" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Вестерны
-https://live.antenna-tv.com/vesterny/index.m3u8
-#EXTINF:-1 tvg-id="AntennaWar.ru" tvg-name="ANTENNA Военные" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Военные
-https://live.antenna-tv.com/voennye/index.m3u8
-#EXTINF:-1 tvg-id="AntennaVostochnayaEvropa.ru" tvg-name="ANTENNA Восточная Европа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vostochnaya-evropa/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Восточная Европа
-https://live.antenna-tv.com/vostochnaya-evropa/index.m3u8
-#EXTINF:-1 tvg-id="AntennaWWII.ru" tvg-name="ANTENNA Великая Отечественная" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vov/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Великая Отечественная
-https://live.antenna-tv.com/vov/index.m3u8
-#EXTINF:-1 tvg-id="AntennaVyzhivanie.ru" tvg-name="ANTENNA Выживание" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vyzhivanie/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Выживание
-https://live.antenna-tv.com/vyzhivanie/index.m3u8
-#EXTINF:-1 tvg-id="AntennaYaponskoe.ru" tvg-name="ANTENNA Японское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/yaponskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Японское кино
-https://live.antenna-tv.com/yaponskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaZhenskoe.ru" tvg-name="ANTENNA Женское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/zhenskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Женское кино
-https://live.antenna-tv.com/zhenskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaAction.ru" tvg-name="ANTENNA Боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Боевики
-https://live.antenna-tv.com/boeviki/index.m3u8
-#EXTINF:-1 tvg-id="AntennaRomance.ru" tvg-name="ANTENNA Мелодрамы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/melodramy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мелодрамы
-https://live.antenna-tv.com/melodramy/index.m3u8
-#EXTINF:-1 tvg-id="AntennaMyuzikly.ru" tvg-name="ANTENNA Мюзиклы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/myuzikly/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мюзиклы
-https://live.antenna-tv.com/myuzikly/index.m3u8
-#EXTINF:-1 tvg-id="AntennaSovietComedy.ru" tvg-name="ANTENNA Советские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-komedii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Советские комедии
-https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
-#EXTINF:-1 tvg-id="AntennaSovietCinema.ru" tvg-name="ANTENNA Советское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Советское кино
-https://live.antenna-tv.com/sovetskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaIndianCinema.ru" tvg-name="ANTENNA Индийское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/indiyskoe/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Индийское кино
-https://live.antenna-tv.com/indiyskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaAziatskieUzhasy.ru" tvg-name="ANTENNA Азиатские ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-uzhasy/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Азиатские ужасы
-https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
-#EXTINF:-1 tvg-id="AntennaCrimeComedy.ru" tvg-name="ANTENNA Криминальные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/krimkom/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Криминальные комедии
-https://live.antenna-tv.com/krimkom/index.m3u8
-#EXTINF:-1 tvg-id="AntennaMystic.ru" tvg-name="ANTENNA Мистика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mistika/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Мистика
-https://live.antenna-tv.com/mistika/index.m3u8
-#EXTINF:-1 tvg-id="AntennaTrueStories.ru" tvg-name="ANTENNA По реальным событиям" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/realnye-sobytiya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA По реальным событиям
-https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaSpace.ru" tvg-name="ANTENNA Космос и будущее" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kosmos/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Космос и будущее
-https://live.antenna-tv.com/kosmos/index.m3u8
-#EXTINF:-1 tvg-id="AntennaTopRated.ru" tvg-name="ANTENNA Высокий рейтинг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/top-rating/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Высокий рейтинг
-https://live.antenna-tv.com/top-rating/index.m3u8
-#EXTINF:-1 tvg-id="AntennaPsychoThriller.ru" tvg-name="ANTENNA Психологические триллеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/psy-trillery/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Психологические триллеры
-https://live.antenna-tv.com/psy-trillery/index.m3u8
-#EXTINF:-1 tvg-id="AntennaProZhivotnyh.ru" tvg-name="ANTENNA Про животных" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/pro-zhivotnyh/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Про животных
-https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKanadaAvstraliya.ru" tvg-name="ANTENNA Канада и Австралия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kanada-avstraliya/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Канада и Австралия
-https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaEkranizacii.ru" tvg-name="ANTENNA Экранизации" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ekranizacii/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Экранизации
-https://live.antenna-tv.com/ekranizacii/index.m3u8
-
-
-
-
-#EXTINF:-1 tvg-id="AntennaKadrBoevik.ru" tvg-name="КАДР Боевик" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-boevik/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Боевик
-https://live.antenna-tv.com/kadr-boevik/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrDetektiv.ru" tvg-name="КАДР Детектив" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-detektiv/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Детектив
-https://live.antenna-tv.com/kadr-detektiv/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrHity.ru" tvg-name="КАДР Хиты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-hity/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Хиты
-https://live.antenna-tv.com/kadr-hity/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrMalyshi.ru" tvg-name="КАДР Малыши" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-malyshi/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Малыши
-https://live.antenna-tv.com/kadr-malyshi/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrMir.ru" tvg-name="КАДР Мир" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Мир
-https://live.antenna-tv.com/kadr-mir/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrMult.ru" tvg-name="КАДР Мульт" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mult/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Мульт
-https://live.antenna-tv.com/kadr-mult/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrNauka.ru" tvg-name="КАДР Наука" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-nauka/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Наука
-https://live.antenna-tv.com/kadr-nauka/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrNovinki.ru" tvg-name="КАДР Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-novinki/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Новинки
-https://live.antenna-tv.com/kadr-novinki/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrRodnoe.ru" tvg-name="КАДР Родное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-rodnoe/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Родное
-https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrSovetskoe.ru" tvg-name="КАДР Советское" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-sovetskoe/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Советское
-https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrTriller.ru" tvg-name="КАДР Триллер" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-triller/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Триллер
-https://live.antenna-tv.com/kadr-triller/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrUzhasy.ru" tvg-name="КАДР Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-uzhasy/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Ужасы
-https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrVoennoe.ru" tvg-name="КАДР Военное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-voennoe/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Военное
-https://live.antenna-tv.com/kadr-voennoe/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrKino.ru" tvg-name="КАДР Кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kino/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Кино
-https://live.antenna-tv.com/kadr-kino/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrKomediya.ru" tvg-name="КАДР Комедия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-komediya/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Комедия
-https://live.antenna-tv.com/kadr-komediya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrMelodrama.ru" tvg-name="КАДР Мелодрама" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-melodrama/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Мелодрама
-https://live.antenna-tv.com/kadr-melodrama/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrFantastika.ru" tvg-name="КАДР Фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-fantastika/picon.png" group-title="ANTENNA (VPN)",КАДР Фантастика
-https://live.antenna-tv.com/kadr-fantastika/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrPriklyucheniya.ru" tvg-name="КАДР Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priklyucheniya/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Приключения
-https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrArthaus.ru" tvg-name="КАДР Артхаус" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Артхаус
-https://live.antenna-tv.com/kadr-arthaus/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrKult.ru" tvg-name="КАДР Культ" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kult/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Культ
-https://live.antenna-tv.com/kadr-kult/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrAnime.ru" tvg-name="КАДР Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Аниме
-https://live.antenna-tv.com/kadr-anime/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrBollivud.ru" tvg-name="КАДР Болливуд" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Болливуд
-https://live.antenna-tv.com/kadr-bollivud/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrTurciya.ru" tvg-name="КАДР Турция" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-turciya/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Турция
-https://live.antenna-tv.com/kadr-turciya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrSemya.ru" tvg-name="КАДР Семья" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-semya/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Семья
-https://live.antenna-tv.com/kadr-semya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrDok.ru" tvg-name="КАДР Док" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-dok/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Док
-https://live.antenna-tv.com/kadr-dok/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrIstoriya.ru" tvg-name="КАДР История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР История
-https://live.antenna-tv.com/kadr-istoriya/index.m3u8
-#EXTINF:-1 tvg-id="AntennaKadrPriroda.ru" tvg-name="КАДР Природа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priroda/picon.png" group-title="GRAND PLUS IPTV/КАДР TV",КАДР Природа
-https://live.antenna-tv.com/kadr-priroda/index.m3u8
-#EXTINF:-1 tvg-id="AntennaAziatskieBoeviki.ru" tvg-name="ANTENNA Азиатские боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="GRAND PLUS IPTV/ANTENNA TV",ANTENNA Азиатские боевики
-https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
 
 
 #EXTINF:-1 group-title="GRAND PLUS IPTV/ВИКТОРИЯ TV", Первый канал (+4)
