@@ -29,7 +29,7 @@ https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=ss
 #EXTINF:-1 group-title="GRAND TV",МузТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=8pFMDj97Bhzg-EERYteJow&e=2096545679&scheme=https
-#EXTINF:-1 group-title="GRAND TV", FON TV
+#EXTINF:-1 group-title="GRAND TV", FON Music
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=7-myhO5B4hkRVIv_7gzUag&e=2096545679&scheme=https
 
@@ -115,8 +115,7 @@ http://tv.shbro.org/stream/35AA07ACC53A/e2a8videom3u8.m3u8
 http://tv.shbro.org/stream/35AA07ACC53A/02efvideom3u8.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/c40rVLz1/Prodvizenie.png" group-title="GRAND TV",Продвижение
 http://tv.shbro.org/stream/35AA07ACC53A/b275videom3u8.m3u8
-#EXTINF:-1 tvg-logo="https://shams.usite.pro/Log/Discovery.png" group-title="GRAND TV",Discovery
-http://tv.shbro.org/stream/35AA07ACC53A/nnelindexm3u8_a6c8.m3u8
+
 #EXTINF:-1 group-title="GRAND TV",Документалки и шоу
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=h_4EbrxTXxZ5k1EWjPsUNA&e=2093994855&scheme=https
@@ -246,18 +245,6 @@ rtmp://vkvsd196.okcdn.ru/playback/12955145284352?stkn=z4T70nsJfsesUP9S-NMciqKLtV
 rtmp://vkvsd80.okcdn.ru/playback/11445095639945?stkn=isz4WXJ0c-P9MNBOKakZS1dQYkSmIEQX81ccorrT3ZqaCJiGkrCrrBEClpFFXVYJSlMjslcRhb0A&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
 
-#EXTINF:-1 tvg-logo="https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/8986.png" group-title="GRAND TV",Okko ФУТБОЛ
-http://stream.mcquack.net/491/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/kQq5DMU.png" group-title="GRAND TV",Okko ПРАЙМ СПОРТ 
-http://stream.mcquack.net/493/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/SYOaOQc.png" group-title="GRAND TV",Okko Sport 
-http://stream.mcquack.net/492/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/NwQ7GBy.png" group-title="GRAND TV",ОСТРОСЮЖЕТНОЕ HD 
-http://stream.mcquack.net/214/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KcOi4Os.png" group-title="GRAND TV",БЛОКБАСТЕР HD 
-http://stream.mcquack.net/364/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UG63hZ0.png" group-title="GRAND TV",ШОКИРУЮЩЕЕ HD
-http://stream.mcquack.net/75/index.m3u8
 
 #EXTINF:-1 tvg-id="tv1-kg-hd" tvg-logo="https://iptvx.one/picons/tv1-kg-hd.png",TV1 KG БИШКЕК CITY
 #EXTGRP:GRAND TV
@@ -308,14 +295,10 @@ http://212.42.117.34:8080/hls/OshTV.m3u8
 https://dvrfl07.bozztv.com/ushba-rvisionmovies/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="GRAND TV" audio-track="rus",Колобок ТВ - VHS Melodrama
 https://stream.ushba.tv/akamaiushba/ushba64/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="GRAND TV" audio-track="rus",Kinosweet
-http://stream.mcquack.net/447/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="GRAND TV" audio-track="rus",Kinowood HD
-http://stream.mcquack.net/446/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="GRAND TV" audio-track="rus",SuzuS TV Cinema
 https://fl1003.bozztv.com/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="GRAND TV" audio-track="rus",SuzuS TV Kinozakaz
-http://timeshift.arpinet.am/237/index.m3u8
+
 #EXTINF:-1 group-title="GRAND TV" audio-track="rus",SuzuS TV Survival
 https://stream.ushba.tv/akamaiushba/ushba82/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="GRAND TV" audio-track="rus",Action Hollywood Movies
@@ -373,8 +356,6 @@ https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=04
 #EXTINF:-1 group-title="GRAND TV",GRAND TV   MOOZHITS
 https://tvextra-hls.b-cdn.net/moozhits/moozhits.m3u8
 
-#EXTINF:-1 group-title="GRAND TV",GRAND TV VIVA
-https://hls.goodgame.ru/hls/180805.m3u8?_HLS_msn=137954&token=BvZ3PKS44Iix4TnPhtD2wQ
 #EXTINF:-1 group-title="GRAND TV",GRAND TV A BAZA
 http://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
 
@@ -518,11 +499,6 @@ https://data00-cdn.11cdn.org/fi2lm/375eb63c22e3c4d8d68b12f4be24f934/7f_3.Zima.v.
 
 
 
-#EXTINF:-1 group-title="4K VIDEO (VPN)" tvg-logo="https://pic.rtbcdn.ru/video/8a/8f/8a8fb71bed7423746a80654fc5ba541e.jpg", Лес В 4К
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://river-4-453.rtbcdn.ru/hls-vod/uMHSfiYhLea9VPld5ffyvA/1798059414/2656/0x5000039ce83bb529/3a14e22cc0b24da0b4c9994cfbbfff0a.mp4.m3u8?i=3840x2160_15561&streams=v1a1
-
-
 
 #EXTINF:-1 group-title="RUZIEV IPTV/АНТЕННА TV", Big Planet
 https://fr-01.smotret-televizor.sbs/live/0A5F1H2ScVUyC0wQ.m3u8
@@ -534,7 +510,7 @@ https://fr-01.smotret-televizor.sbs/live/vL0ogbPiKB_xRadF.m3u8
 https://fr-01.smotret-televizor.sbs/live/UJw5brwLnWZ9MxSG.m3u8
 #EXTINF:-1 group-title="RUZIEV IPTV/АНТЕННА TV", Большая азия
 https://fr-01.smotret-televizor.sbs/live/W6PF30Kb3sCQkSXl.m3u8
-#EXTINF:-1 group-title="Antenna TV",Terra
+#EXTINF:-1 group-title="RUZIEV IPTV/АНТЕННА TV",Terra
 https://fr-01.smotret-televizor.sbs/live/cliK2l8GyMqv1zp7.m3u8
 #EXTINF:-1 group-title="RUZIEV IPTV/АНТЕННА TV", Приключения HD
 https://fr-01.smotret-televizor.sbs/live/A7xk9BdLY_vxj4_H.m3u8
