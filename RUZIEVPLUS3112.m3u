@@ -73589,205 +73589,205 @@ http://10.80.8.12:4022/udp/234.30.30.58:3058
 
 
 
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", wexilon
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", wexilon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/219534.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", wexilon1
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", wexilon1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/222907.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", VHS кино
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", VHS кино
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/218531.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Disney XD
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Disney XD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/222530.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", x2Neron
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", x2Neron
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/3592.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", VIVA Russia
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", VIVA Russia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/180805.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", KinoMix
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", KinoMix
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/216612.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", KinoMix2
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", KinoMix2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/220491.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", FAN TV 
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", FAN TV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/157239.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ",Selecao TV
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ",Selecao TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/163253.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ",Selecao TV 2
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ",Selecao TV 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/157269.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", runepi
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", runepi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/210953.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", MovieToper
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", MovieToper
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/214749.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", TytyTv
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", TytyTv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/206510.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", DreakingDad
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", DreakingDad
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/219817.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", ВИДЕОКАССЕТА
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", ВИДЕОКАССЕТА
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/176975.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", KPOT666NETOT
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", KPOT666NETOT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/207482.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Scripach TV
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Scripach TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/217083.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", kino777
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", kino777
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/219255.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", УЖАСЫ ФАНТАСТИКА 70-80-90
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", УЖАСЫ ФАНТАСТИКА 70-80-90
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/211351.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", CriminalStories
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", CriminalStories
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/222271.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", tocoxoj361
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", tocoxoj361
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/218475.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Малдер Всё ТВ
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Малдер Всё ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/153640.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", CyberTV 1
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", CyberTV 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/214454.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Кино Jam
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Кино Jam
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/210182.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Fox Kids Remastered
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Fox Kids Remastered
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/215291.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", JTXOnline
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", JTXOnline
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/220683.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", slava_gv
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", slava_gv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/131356.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", TV SERIES
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", TV SERIES
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/186021.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ",WWW 
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ",WWW 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/192005.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Азиатские танцульки
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Азиатские танцульки
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://hls.goodgame.ru/hls/196745.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Sever TV
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Sever TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://hls.goodgame.ru/hls/146065.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ",Tocoxoj361
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ",Tocoxoj361
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://hls.goodgame.ru/hls/218475.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Ретро Мульт 
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Ретро Мульт 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://hls.goodgame.ru/hls/213086.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ",Первый Автомобильный Телеканал 
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ",Первый Автомобильный Телеканал 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://hls.goodgame.ru/hls/206355.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Lofi музыка для учебы и работы. Кофе. Динозавры.
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Lofi музыка для учебы и работы. Кофе. Динозавры.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/218690.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", MrErrorHQ
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", MrErrorHQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/189082.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", RE_BOOT
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", RE_BOOT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/221456.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Кибер-Дед
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Кибер-Дед
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/218490.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", STALKER Music 24/7 
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", STALKER Music 24/7 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/222374.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Mikulski_24/7
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Mikulski_24/7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/167782.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", ♥️ 24/7 Chill, Lo-fi, Retrowave, Electronic music | Palmera Blanca Radio
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", ♥️ 24/7 Chill, Lo-fi, Retrowave, Electronic music | Palmera Blanca Radio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/214802.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", FrostS1de
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", FrostS1de
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/6870_720.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Nostromia
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Nostromia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/36707_720.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", VKTV HD CINEMA
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", VKTV HD CINEMA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/219129.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", ZAPAH_KNIG
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", ZAPAH_KNIG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/168041.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Konta_TV
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Konta_TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/223614.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", 🔥ВИДЕОСАЛОН 90-ых🔥
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", 🔥ВИДЕОСАЛОН 90-ых🔥
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/13766.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", КИНОУЖАС HD
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", КИНОУЖАС HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/222400.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", SIRIUS HD TV (AZ-TR)
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", SIRIUS HD TV (AZ-TR)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/211270.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Tv70 [ TR ]
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Tv70 [ TR ]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/220956.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", POGREBOK_TV
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", POGREBOK_TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/34633.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", KinoZALL
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", KinoZALL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/221231.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", LollyDragon
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", LollyDragon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/183946_720.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", TMF RUS
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", TMF RUS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/201891.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", valeric92
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", valeric92
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/9348.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", TechnoDanceMusic
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", TechnoDanceMusic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/180509.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", HF_GL
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", HF_GL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/17605.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", XaiDan
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", XaiDan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/222886.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", STRIMACH
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", STRIMACH
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/154297.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", 24/7-Радио ЯН-ФМ Мега-Турбо (Сочи)
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", 24/7-Радио ЯН-ФМ Мега-Турбо (Сочи)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/201765.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Hazardor
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Hazardor
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/202644.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", JacksonTV
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", JacksonTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/121416.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", RedDeadRasta-TTV
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", RedDeadRasta-TTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/222610.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", ЭФДЖИСИ
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", ЭФДЖИСИ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/209608.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", Eatalot
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", Eatalot
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/107721_720.m3u8
-#EXTINF:-1 tvg-logo=https://i.ibb.co/dw872B9j/image-12.png tvg-id=" group-title=GRAND IPTV/ГУДГЕЙМ", KA6AH1990
+#EXTINF:-1 group-title="GRAND IPTV/ГУДГЕЙМ", KA6AH1990
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.06
 http://hls.goodgame.ru/hls/137108.m3u8
 
