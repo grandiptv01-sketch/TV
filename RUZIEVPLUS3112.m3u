@@ -20,6 +20,29 @@ http://streamer.enchart.one/42/4a377d8001f3e1a087ef6b007750604270872876/3875/str
 https://cutt.ly/jyizq0qF
 #EXTINF:-1 group-title="GRAND TV" tvg-id="ttv32716" tvg-name="GRAND TV" catchup="default" catchup-source="http://streamer.enchart.one/42/5a9c59f67c93a361370e8f2794ea28fd65222c8c/3866/stream.m3u8?utc=${start}&lutc=${timestamp}" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/8RB5ZF6a8W06V4l1jiSZurZYtdQxdZ.png",GRAND TV
 http://streamer.enchart.one/42/5a9c59f67c93a361370e8f2794ea28fd65222c8c/3866/stream.m3u8
+
+
+#EXTINF:-1 group-title="GRAND TV",Феникс+Кино
+http://88.218.242.237:8001/feniks_plus_kino_HD
+#EXTINF:-1 group-title="GRAND TV",Vesna
+http://88.218.242.237:8001/Romance_HD
+#EXTINF:-1 group-title="GRAND TV",Scream HD
+http://88.218.242.237:8001/Scream_HD
+#EXTINF:-1 group-title="GRAND TV",Detective Jam HD
+http://88.218.242.237:8001/DetectiveJam_HD
+#EXTINF:-1 group-title="GRAND TV",Киноман
+http://88.218.242.237:8001/kinoman
+#EXTINF:-1 group-title="GRAND TV",Магнат
+http://88.218.242.237:8001/Magnat_HD
+#EXTINF:-1 group-title="GRAND TV",Пёс и Ко
+http://88.218.242.237:8001/pes-i-ko
+#EXTINF:-1 group-title="GRAND TV",Исследователи
+http://88.218.242.237:8001/The_Explorers_HD
+#EXTINF:-1 group-title="GRAND TV",Еда
+http://88.218.242.237:8001/eda
+#EXTINF:-1 group-title="GRAND TV",Начать Триумф
+http://88.218.242.237:8001/Start_Triumf_HD
+
 #EXTINF:-1 tvg-id="MTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="GRAND TV",MTV (France) (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="GRAND TV",MTV (Germany)
@@ -31,7 +54,8 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTVLCOPT:http-referrer=https://bhoomtv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8
-
+#EXTINF:-1 tvg-id="RadioEdelweiss.cl" tvg-chno="1256" tvg-name="Radio Edelweiss" tvg-logo="https://cdn.m3u.cl/logo/1313_Radio_Edelweiss.png" tvg-country="CL" tvg-language="spa" group-title="GRAND TV" nexus-score="79",Radio Edelweiss 
+https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8
 #EXTINF:-1 tvg-id="MTV.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="GRAND TV",MTV (United Kingdom) 
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #EXTINF:-1 tvg-id="MTV.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="GRAND TV",MTV (United States) 
@@ -360,47 +384,6 @@ rtmp://vkvsd80.okcdn.ru/playback/11445095639945?stkn=isz4WXJ0c-P9MNBOKakZS1dQYkS
 
 
 
-#EXTINF:-1 tvg-id="tv1-kg-hd" tvg-logo="https://iptvx.one/picons/tv1-kg-hd.png",TV1 KG БИШКЕК CITY
-#EXTGRP:GRAND TV
-https://kgtv.online/live/tv1kg_bishkek_city/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://iptvx.one/picons/tv1-kg-hd.png",TV1 KG Бишкек шаары
-#EXTGRP:GRAND TV
-https://kgtv.online/live/tv1kg_bishkek_shaary/index.m3u8
-
-#EXTINF:-1 tvg-id="tv1-cinemastan-kg" tvg-logo="https://epg.iptvx.one/picons/tv1-cinemastan-kg.png",TV1 KG Cinemastan
-#EXTGRP:GRAND TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/106.0.0.0 Mobile Safari/537.36
-https://kgtv.online/live/tv1kg_cinemastan/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783089596/itu0anr8pvqkzxcv6xgi.png",Любимый KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/lyubimyy/0.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://7tv.kg/wp-content/uploads/2021/02/cropped-favicon.png",7 TV KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/7_kanal/0.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/v1764115010/mwtcvccxcptemhopdzmu.jpg",8 канал KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/8_kanal/0.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://s6.iimage.su/s/21/gUjZWquxfH1WkulUvZOuNFJWd16r7cz42t2MBguRi.png",Международный KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/mtv/0.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/v1764115988/as0kjpy1lsvo7stnpwbk.png",TMedia KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/tmedia/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn9yp0Yv5oSmtpgZtF9ubnCU95yJYGh2UU2Sv3_v97&s",Ош Тв KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/osh_tv/OshTV.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://epg.iptvx.one/picons/osh-pirim-kg.png",Ош Пирим KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/oshpirim/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1764231538/hpxhp14ek1agcsimlsuk.png",Nur TV KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/nur_tv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://epg.iptvx.one/picons/regiontv-kg.png",Region TV KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/region_tv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270058/zxnmyoruldbitdzo3kip.jpg",ЮТС KG 
-#EXTGRP:GRAND TV
-https://kgtv.online/live/yutc/index.m3u8
 #EXTINF:-1 group-title="GRAND TV" audio-track="rus",Манас ТВ
 http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 group-title="GRAND TV" audio-track="rus",Ош Пирим KG
@@ -39711,427 +39694,6 @@ https://stream9.itv.uz/t/wI4Jyzqq3HMyS11TgUfhug/e/1781247303/1499/index.m3u8
 
 
 
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Первый канал
-https://str2.tvcom.uz/111/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Первый канал HD
-https://str2.tvcom.uz/183/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Россия 1
-https://str5.tvcom.uz/2/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",НТВ
-https://str5.tvcom.uz/5/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Доктор
-https://str2.tvcom.uz/170/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Моя Планета
-https://str5.tvcom.uz/121/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",8 TV
-https://str2.tvcom.uz/151/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",365 Дней
-https://str2.tvcom.uz/48/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Бобёр
-https://str5.tvcom.uz/128/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Загородный
-https://str2.tvcom.uz/97/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Наша сибирь
-https://str5.tvcom.uz/164/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Живи
-https://str2.tvcom.uz/71/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Живи Активно
-https://str2.tvcom.uz/81/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Охота и рыбалка
-https://str5.tvcom.uz/46/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Охотник и Рыболов
-https://str5.tvcom.uz/154/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Драйв
-https://str5.tvcom.uz/77/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Авто Плюс
-https://str5.tvcom.uz/44/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Дикая Охота
-https://str5.tvcom.uz/203/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Дикая Рыбалка
-https://str5.tvcom.uz/226/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Приключения
-https://str2.tvcom.uz/159/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Точка Отрыва
-https://str5.tvcom.uz/248/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Insight TV
-https://str2.tvcom.uz/158/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Глазами Туриста
-https://str2.tvcom.uz/163/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Museum TV
-https://str5.tvcom.uz/258/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Живая Природа
-https://str5.tvcom.uz/101/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Discovery Channel
-https://str5.tvcom.uz/59/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Viasat Nature
-https://str5.tvcom.uz/141/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Viasat Explore
-https://str5.tvcom.uz/49/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Viasat History
-https://str5.tvcom.uz/50/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",National Geographic
-https://str2.tvcom.uz/20/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Nat Geo Wild
-https://str5.tvcom.uz/168/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Animal Planet
-https://str5.tvcom.uz/17/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",В мире животных
-https://str5.tvcom.uz/82/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Живая Планета
-https://str5.tvcom.uz/162/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",OCEAN TV
-https://str5.tvcom.uz/175/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Техно 24
-https://str2.tvcom.uz/45/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Арсенал
-https://str2.tvcom.uz/96/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",История
-https://str5.tvcom.uz/161/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Наука
-https://str2.tvcom.uz/123/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Первый Космический
-https://str5.tvcom.uz/155/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Тайны галактики
-https://str2.tvcom.uz/134/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Культура
-https://str2.tvcom.uz/52/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Усадьба
-https://str2.tvcom.uz/99/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Здоровое ТВ
-https://str2.tvcom.uz/73/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Кухня ТВ
-https://str2.tvcom.uz/19/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Загородная жизнь
-https://str2.tvcom.uz/132/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Вопросы и Ответы
-https://str2.tvcom.uz/74/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",ZooПарк
-https://str2.tvcom.uz/89/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Домашние Животные
-https://str5.tvcom.uz/57/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Точка РФ
-https://str5.tvcom.uz/75/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",FUEL TV
-https://str5.tvcom.uz/206/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",ТВЦ
-https://str5.tvcom.uz/187/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Звезда
-https://str5.tvcom.uz/54/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",МИР
-https://str2.tvcom.uz/137/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Домашний
-https://str5.tvcom.uz/103/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",ТВ3
-https://str2.tvcom.uz/53/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Мужское кино
-https://str2.tvcom.uz/36/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Кинохит
-https://str2.tvcom.uz/62/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Киномикс
-https://str2.tvcom.uz/3/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Кинокомедия
-https://str2.tvcom.uz/92/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Киносвидание
-https://str5.tvcom.uz/72/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Наше Новое Кино
-https://str2.tvcom.uz/55/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Кинопремьера
-https://str5.tvcom.uz/22/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Киносемья
-https://str2.tvcom.uz/63/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Киносерия
-https://str2.tvcom.uz/93/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Родное кино
-https://str5.tvcom.uz/56/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Индийское кино
-https://str2.tvcom.uz/67/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Дом кино
-https://str5.tvcom.uz/61/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Кинопоказ
-https://str5.tvcom.uz/64/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Cinema
-https://str2.tvcom.uz/124/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Hollywood
-https://str2.tvcom.uz/133/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Star Cinema
-https://str2.tvcom.uz/228/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TV1000 Action
-https://str5.tvcom.uz/108/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TV1000
-https://str5.tvcom.uz/65/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TV1000 Русское кино
-https://str5.tvcom.uz/66/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",VIP PREMIERE
-https://str5.tvcom.uz/173/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",VIP Serial
-https://str5.tvcom.uz/234/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",VIP Comedy
-https://str5.tvcom.uz/219/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Дорама
-https://str2.tvcom.uz/80/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Bollywood
-https://str5.tvcom.uz/185/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Русский бестселлер
-https://str5.tvcom.uz/210/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Русский детектив
-https://str5.tvcom.uz/211/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Ретро ТВ
-https://str2.tvcom.uz/51/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Карусель
-https://str5.tvcom.uz/16/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Уникум
-https://str5.tvcom.uz/15/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Мульт
-https://str2.tvcom.uz/122/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Рыжий
-https://str2.tvcom.uz/98/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",СТС kids
-https://str2.tvcom.uz/135/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Da Vinci
-https://str5.tvcom.uz/109/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TiJi
-https://str5.tvcom.uz/182/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Мультиландия
-https://str2.tvcom.uz/177/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Nickelodeon
-https://str2.tvcom.uz/202/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Nicktoons
-https://str5.tvcom.uz/247/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Nick Jr
-https://str2.tvcom.uz/246/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Gulli Girl
-https://str5.tvcom.uz/186/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Капитан Фантастика
-https://str2.tvcom.uz/153/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Смайлик ТВ
-https://str2.tvcom.uz/100/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Мама
-https://str5.tvcom.uz/160/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Детский мир
-https://str5.tvcom.uz/14/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Duck TV
-https://str5.tvcom.uz/149/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",В гостях у сказки
-https://str2.tvcom.uz/152/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Сарафан
-https://str2.tvcom.uz/165/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Телекафе
-https://str2.tvcom.uz/43/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Авто 24
-https://str5.tvcom.uz/76/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Наша Тема
-https://str5.tvcom.uz/218/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Bridge TV classic
-https://str2.tvcom.uz/112/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TRT MUZIK
-https://str5.tvcom.uz/176/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",RU.TV
-https://str5.tvcom.uz/70/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",МузТВ
-https://str2.tvcom.uz/68/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Музыка Первого
-https://str2.tvcom.uz/69/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Fashion TV
-https://str5.tvcom.uz/120/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Ля-минор
-https://str2.tvcom.uz/18/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Туган Тел
-https://str2.tvcom.uz/150/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TRT AVAZ
-https://str5.tvcom.uz/116/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",МИР 24
-https://str2.tvcom.uz/138/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Qazaqstan
-https://str2.tvcom.uz/105/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",CNN International
-https://str2.tvcom.uz/147/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",РБК
-https://str2.tvcom.uz/104/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TRT HABER
-https://str2.tvcom.uz/129/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",CGTN Русский
-https://str2.tvcom.uz/87/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",CGTN
-https://str5.tvcom.uz/225/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",CNBC
-https://str2.tvcom.uz/181/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",AZ TV
-https://str5.tvcom.uz/213/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Todjikiston
-https://str5.tvcom.uz/117/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",ТНВ-Планета
-https://str2.tvcom.uz/91/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Turkmenistan
-https://str2.tvcom.uz/130/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Хабар 24
-https://str5.tvcom.uz/79/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",KBS WORLD
-https://str5.tvcom.uz/115/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",NHK WORLD JAPAN
-https://str5.tvcom.uz/131/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",O'zbekiston 24
-https://str5.tvcom.uz/42/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Yoshlar
-https://str5.tvcom.uz/25/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Dasturxon TV
-https://str5.tvcom.uz/143/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",BiZ TV
-https://str5.tvcom.uz/188/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Hayot TV
-https://str5.tvcom.uz/256/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Cinemedia
-https://str5.tvcom.uz/257/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",ITV Cinema
-https://str5.tvcom.uz/242/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Mahalla
-https://str5.tvcom.uz/35/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",O'zbekiston
-https://str5.tvcom.uz/24/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Nurafshon TV
-https://str5.tvcom.uz/144/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",LUX TV
-https://str5.tvcom.uz/78/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",S-Ikbol
-https://str5.tvcom.uz/171/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Ruxsor TV
-https://str5.tvcom.uz/146/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Toshkent
-https://str5.tvcom.uz/26/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TARAQQIYOT
-https://str5.tvcom.uz/119/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Vodiy TV
-https://str5.tvcom.uz/208/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",RENESSANS TV
-https://str5.tvcom.uz/145/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Uzreport
-https://str5.tvcom.uz/37/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Gold UZ TV
-https://str5.tvcom.uz/207/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",MAKON TV
-https://str5.tvcom.uz/233/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Qiziq tv
-https://str5.tvcom.uz/243/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Retro
-https://str2.tvcom.uz/244/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Muloqot TV
-https://str5.tvcom.uz/189/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",FARGONA MTRK
-https://str2.tvcom.uz/194/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",XORAZM MTRK
-https://str5.tvcom.uz/197/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",SURXONDARYO MTRK
-https://str2.tvcom.uz/196/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",QARAQALPAQSTAN MTRK
-https://str5.tvcom.uz/200/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",SAMARQAND MTRK
-https://str5.tvcom.uz/201/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",NAMANGAN MTRK
-https://str2.tvcom.uz/199/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",ANDIJON MTRK
-https://str2.tvcom.uz/193/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",NAVOIY MTRK
-https://str5.tvcom.uz/191/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",QASHQADARYO MTRK
-https://str5.tvcom.uz/195/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",SIRDARYO MTRK
-https://str5.tvcom.uz/192/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",JIZZAX MTRK
-https://str2.tvcom.uz/198/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",BUXORO MTRK
-https://str5.tvcom.uz/190/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",8-TV Xorazm
-https://str2.tvcom.uz/221/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Jizzax TV
-https://str5.tvcom.uz/232/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Denov TV
-https://str5.tvcom.uz/245/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Amudaryo TV
-https://str2.tvcom.uz/223/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Nasaf TV
-https://str5.tvcom.uz/224/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Ellikqala TV
-https://str5.tvcom.uz/222/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TTV KINO
-https://str5.tvcom.uz/231/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",ITV Kids
-https://str2.tvcom.uz/259/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Farovon Yurt
-https://str2.tvcom.uz/249/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",ZOR TV
-https://str5.tvcom.uz/23/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",FUTBOL TV
-https://str5.tvcom.uz/33/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Sport
-https://str2.tvcom.uz/27/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Mening Yurtim
-https://str2.tvcom.uz/34/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Milliy TV
-https://str5.tvcom.uz/40/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",MYDAYTV
-https://str2.tvcom.uz/7/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Sevimli
-https://str5.tvcom.uz/38/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Kinoteatr
-https://str5.tvcom.uz/32/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TVCOM LIVE | KINO
-https://str5.tvcom.uz/999/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Biz Cinema
-https://str2.tvcom.uz/212/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Madaniyat va Marifat
-https://str2.tvcom.uz/28/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Dunyo Boylab
-https://str2.tvcom.uz/29/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",O'zbekiston tarixi
-https://str2.tvcom.uz/83/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",AQLVOY
-https://str5.tvcom.uz/140/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Bolajon
-https://str5.tvcom.uz/30/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",mimi TV
-https://str2.tvcom.uz/216/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Shifo TV
-https://str2.tvcom.uz/215/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TVCOM LIVE | KLIPLAR
-https://str2.tvcom.uz/998/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",FTV
-https://str5.tvcom.uz/39/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",NAVO
-https://str2.tvcom.uz/31/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",MUZTV UZ
-https://str5.tvcom.uz/139/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",BiZ Music
-https://str2.tvcom.uz/214/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",ITV Music
-https://str2.tvcom.uz/241/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",S-Music
-https://str2.tvcom.uz/220/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TTV Musiqa
-https://str5.tvcom.uz/229/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TTV
-https://str5.tvcom.uz/230/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",NTV
-https://str5.tvcom.uz/235/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Istiqlol TV
-https://str5.tvcom.uz/236/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Eurosport 1
-https://str2.tvcom.uz/13/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Eurosport 2
-https://str5.tvcom.uz/209/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Setanta Sports 1
-https://str5.tvcom.uz/94/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Setanta Sports 2
-https://str2.tvcom.uz/95/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",Viasat Sport
-https://str5.tvcom.uz/107/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",KHL
-https://str5.tvcom.uz/85/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",MMA-TV
-https://str2.tvcom.uz/88/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",TRACE SPORTS STARS
-https://str2.tvcom.uz/156/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 group-title="RUZIEV IPTV/TV COM UZ",МАТЧ! Планета
-https://str2.tvcom.uz/169/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 
 
 
@@ -40139,7 +39701,7 @@ https://str2.tvcom.uz/169/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 
 
 
-#PLAYLIST:MirovoyTV VipTV — Umumiy pleylist
+
 #EXTINF:-1 tvg-name="Eurosport 1" group-title="GRAND IPTV/SPORT  X",Eurosport 1
 http://stream.mcquack.net/176/index.m3u8
 #EXTINF:-1 tvg-name="5Sport (Израиль)" group-title="GRAND IPTV/SPORT  X",5Sport (Израиль)
